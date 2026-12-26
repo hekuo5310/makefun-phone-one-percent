@@ -1,5 +1,5 @@
 // Saving It For The Map — entry for u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a.
-// One percent left, zero regrets about the cat-photo marathon.
+// One percent left, and zero regrets about the cat-photo marathon.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
